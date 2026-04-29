@@ -66,10 +66,5 @@ src/
 
 For inquiries about our architectural and interior design services, please visit the Contact page or reach out through the contact form on the website.
 
-## 📝 License
-
-[Add your license information here]
-
----
 
 **The Opal Space** - Excellence in Architecture & Interior Design
