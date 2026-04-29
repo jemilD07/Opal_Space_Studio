@@ -1,0 +1,35 @@
+:root {
+    /* Primary Colors */
+    --primary-dark: #1E2327;    /* Rich dark charcoal */
+    --primary-light: #F8F5F0;   /* Clean warm white */
+    
+    /* Accent Colors */
+    --accent-gold: #C4A87F;     /* Warm brass tone */
+    --accent-dark: #5D4B36;     /* Deep walnut */
+    --accent-light: #D7CEC1;    /* Soft stone */
+    
+    /* Background Colors */
+    --bg-primary: #F8F5F0;      /* Main background */
+    --bg-secondary: #EDE9E3;    /* Secondary background */
+    --bg-dark: #1E2327;         /* Dark background */
+    
+    /* Text Colors */
+    --text-primary: #1E2327;    /* Main text */
+    --text-secondary: #4A4F54;  /* Secondary text */
+    --text-light: #F8F5F0;      /* Light text */
+    
+    /* Interactive States */
+    --hover-light: #FFFFFF;
+    --hover-dark: #121619;
+    --active-color: #B89B6B;
+    
+    /* UI Elements */
+    --border-color: rgba(30, 35, 39, 0.12);
+    --shadow-color: rgba(30, 35, 39, 0.1);
+    --overlay-color: rgba(30, 35, 39, 0.6);
+    
+    /* Semantic Colors */
+    --success-color: #4A7C59;
+    --error-color: #C1666B;
+    --info-color: #4281A4;
+}

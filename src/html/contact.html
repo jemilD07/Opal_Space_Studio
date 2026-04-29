@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | The Opal Space</title>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../css/base/reset.css" />
+    <link rel="stylesheet" href="../css/layout/grid.css" />
+    <link rel="stylesheet" href="../css/components/header.css" />
+    <link rel="stylesheet" href="../css/components/footer.css" />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="stylesheet" href="../css/pages/contact.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+
+    <!-- Header Component -->
+    <div id="header-container"></div>
+    
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+        <div class="hero-background">
+            <img src="../assets/images/gallery/Contact_hero.jpg" alt="Luxury Interior Design Studio" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <span class="overline">Get in Touch</span>
+            <h1>Let's Create Something Extraordinary</h1>
+            <p class="hero-subtitle">
+                Transform your vision into timeless elegance
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2>Connect With Us</h2>
+          <p class="contact-description">
+            We're here to bring your vision to life. Reach out to discuss your
+            project or schedule a consultation with our design experts.
+          </p>
+
+          <div class="info-cards">
+            <div class="info-card">
+              <i class="fas fa-location-dot"></i>
+              <h3>Studio Location</h3>
+              <p>
+                42nd Floor, One Lodha Place<br />Senapati Bapat Marg, Lower
+                Parel<br />Mumbai 400013
+              </p>
+            </div>
+
+            <div class="info-card">
+              <i class="fas fa-phone-alt"></i>
+              <h3>Contact Details</h3>
+              <p>Tel: +91 22 4567 8900<br />Email: inquiryatopal@gmail.com</p>
+            </div>
+
+            <div class="info-card">
+              <i class="far fa-clock"></i>
+              <h3>Studio Hours</h3>
+              <p>
+                Monday - Friday: 9:00 AM - 6:00 PM<br />Saturday: By Appointment
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contactForm">
+            <div class="form-header">
+              <h2>Start Your Journey</h2>
+              <p>Share your project vision with us</p>
+            </div>
+
+            <div class="form-group">
+              <input type="text" id="name" name="name" required />
+              <label for="name">Full Name</label>
+            </div>
+
+            <div class="form-group">
+              <input type="email" id="email" name="email" required />
+              <label for="email">Email Address</label>
+            </div>
+
+            <div class="form-group">
+              <input type="tel" id="phone" name="phone" />
+              <label for="phone">Phone Number</label>
+            </div>
+
+            <div class="form-group">
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Select Service</option>
+                <option value="architectural">Architectural Design</option>
+                <option value="interior">Interior Design</option>
+                <option value="consultation">Design Consultation</option>
+                <option value="renovation">Renovation</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+              ></textarea>
+              <label for="message">Your Message</label>
+            </div>
+
+            <button type="submit" class="submit-button">
+              Send Message
+              <i class="fas fa-arrow-right"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+
+    <!-- Update map section -->
+    <!-- Map Section -->
+    <section class="map-section">
+      <div class="map-overlay"></div>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3772.4741325246897!2d72.82567957499376!3d19.001856582163175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7cfe902cf8005%3A0x564f469b2595aa90!2sOne%20Lodha%20Place!5e0!3m2!1sen!2sin!4v1705431977194!5m2!1sen!2sin"
+        width="100%"
+        height="450"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      >
+      </iframe>
+    </section>
+
+    <div id="footer-container"></div>
+
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script>
+      (function () {
+        emailjs.init("DU2qaomi7OV4a72_g");
+      })();
+    </script>
+    <script src="../js/contact.js"></script>
+  </body>
+</html>

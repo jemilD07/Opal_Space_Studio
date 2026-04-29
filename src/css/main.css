@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&family=Lato:wght@300;400;700&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+    --color-charcoal: #2C2C2C;
+    --color-ivory: #F8F5F0;
+    --color-gold: #C9A94A;
+    --color-navy: #0A1C33;
+    --color-white: #FFFFFF;
+    --color-dark: #121212;
+    --color-text-dark: #2C2C2C;  /* Added for dark text */
+    --color-text-light: #F8F5F0; /* Added for light text */
+    
+    --font-heading: 'Playfair Display', serif;
+    --font-subheading: 'Cormorant Garamond', serif;
+    --font-body: 'Lato', sans-serif;
+    --font-accent: 'Inter', sans-serif;
+    
+    --transition: all 0.3s ease;
+}
+
+body {
+    background-color: var(--color-dark);
+    color: var(--color-text-light);
+    font-family: var(--font-body);
+    font-size: 1.6rem;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.glitch-effect {
+    font-family: 'Playfair Display', serif;
+    font-size: 7.2rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    text-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.6),
+        1px 0px 0px rgba(201, 169, 74, 0.4),
+        -1px 0px 0px rgba(201, 169, 74, 0.4); /* hint of gold glitch */
+    letter-spacing: -0.02em;
+    position: relative;
+    z-index: 1;
+    transition: all 0.4s ease;
+}
+
+
+
+
+.hero-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.8rem;
+    color: rgba(255, 255, 255, 0.92); 
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35); 
+    letter-spacing: 0.02em;
+    font-weight: 500;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+
+
+.cta-button {
+    font-family: 'Lato', sans-serif;
+    font-weight: 600;
+    font-size: 1.6rem;
+    padding: 1.6rem 3.6rem;
+    background-color: #D4AF37; 
+    color: #121212;
+    border: none;
+    border-radius: 0.4rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(176, 138, 46, 0.5);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+    backface-visibility: hidden; /* Prevents flicker */
+    will-change: transform; /* Optimizes GPU rendering */
+    position: relative;
+    z-index: 1;
+}
+
+.cta-button:hover {
+    background-color:#B1902B;
+    color: #121212;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px #B1902B;
+}
+
+
+
+
+section h2 {
+    font-size: 4.8rem;
+    margin-bottom: 6rem;
+    color: var(--color-ivory);
+}
+
+/* Update text colors for better visibility */
+.service-box {
+    background: #1a1a1a;
+    border: 1px solid rgba(201, 169, 74, 0.2);
+    color: var(--color-text-light);
+}
+
+.service-box p {
+    font-family: var(--font-body);
+    color: inherit;
+    opacity: 0.8;
+}
+
+.service-list li {
+    color: inherit;
+    opacity: 0.8;
+}
+
+.services-description {
+    color: inherit;
+    opacity: 0.8;
+}
+
+/* Ensure light background sections have dark text */
+.light-bg {
+    background-color: var(--color-ivory);
+    color: var(--color-text-dark);
+}
+
+.light-bg h2,
+.light-bg h3,
+.light-bg p,
+.light-bg li {
+    color: var(--color-text-dark);
+}
+
+/* Keep gold accents consistent */
+.section-label,
+.services-preview h2 {
+    color: var(--color-gold);
+}
+
+.services-description {
+    color: var(--color-white);
+    opacity: 0.8;
+}
+
+.section-label {
+    color: var(--color-gold);
+}
+
+@media (max-width: 768px) {
+    .glitch-effect {
+        font-size: 4.8rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 2.4rem;
+    }
+    
+    section h2 {
+        font-size: 3.6rem;
+    }
+}

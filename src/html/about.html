@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about our architectural design philosophy and team">
+    <title>About Us | The Opal space</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../css/base/reset.css">
+    <link rel="stylesheet" href="../css/layout/grid.css">
+    <link rel="stylesheet" href="../css/components/header.css">
+    <link rel="stylesheet" href="../css/components/footer.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/pages/about.css">
+    <link rel="stylesheet" href="../css/pages/home.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Header Component -->
+    <div id="header-container"></div>
+
+    <!-- About Hero -->
+    <section class="about-hero">
+        <video class="background-video" autoplay loop muted playsinline>
+            <source src="../assets/images/gallery/Our Story.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <h1>Our Story</h1>
+        <p class="subtitle">Creating Timeless Spaces Since 1998</p>
+    </section>
+
+    <!-- Vision Section -->
+    <section class="vision-section">
+        <div class="vision-content">
+            <span class="overline">Our Vision</span>
+            <h2>Redefining Architectural Excellence</h2>
+            <p class="lead-text">At Opal Space, we believe that exceptional architecture has the power to transform lives and shape communities. Our approach combines innovative design with sustainable practices to create spaces that inspire and endure.</p>
+        </div>
+        <div class="vision-image">
+            <video autoplay loop playsinline>
+                <source src="../assets/images/gallery/Gardens by the Bay.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <h2>Meet Our Team</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <div class="member-image">
+                    <img src="../assets/images/gallery/Principal Architect.jpg" alt="John Anderson">
+                </div>
+                <h3>John Anderson</h3>
+                <span class="position">Principal Architect</span>
+                <p>With over 25 years of experience in luxury architectural design.</p>
+            </div>
+            <div class="team-member">
+                <div class="member-image">
+                    <img src="../assets/images/gallery/Interior Design Director.jpg" alt="Sarah Chen">
+                </div>
+                <h3>Sarah Chen</h3>
+                <span class="position">Interior Design Director</span>
+                <p>Specializing in creating harmonious and sophisticated spaces.</p>
+            </div>
+            <div class="team-member">
+                <div class="member-image">
+                    <img src="../assets/images/gallery/Sustainable Design Lead.jpg" alt="Michael Roberts">
+                </div>
+                <h3>Michael Roberts</h3>
+                <span class="position">Sustainable Design Lead</span>
+                <p>Pioneer in integrating eco-friendly solutions with luxury design.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <h2>Our Core Values</h2>
+        <div class="values-grid">
+            <div class="value-card">
+                <i class="fas fa-lightbulb"></i>
+                <h3>Innovation</h3>
+                <p>Pushing boundaries in architectural design and technology</p>
+            </div>
+            <div class="value-card">
+                <i class="fas fa-leaf"></i>
+                <h3>Sustainability</h3>
+                <p>Committed to environmental responsibility in every project</p>
+            </div>
+            <div class="value-card">
+                <i class="fas fa-star"></i>
+                <h3>Excellence</h3>
+                <p>Delivering exceptional quality in every detail</p>
+            </div>
+            <div class="value-card">
+                <i class="fas fa-users"></i>
+                <h3>Collaboration</h3>
+                <p>Working closely with clients to realize their vision</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Component -->
+    <div id="footer-container"></div>
+
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+    <script src="../js/animations.js"></script>
+    <script src="../js/menu.js"></script>
+    
+</body>
+</html>

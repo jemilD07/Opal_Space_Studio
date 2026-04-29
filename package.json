@@ -1,0 +1,31 @@
+{
+  "name": "the-opal-space",
+  "version": "1.0.0",
+  "description": "The Opal Space - Architecture & Interior Design Website",
+  "type": "module",
+  "main": "src/js/main.js",
+  "scripts": {
+    "dev": "http-server src -p 8000 -o",
+    "build": "echo \"No build step required for this static site\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "architecture",
+    "interior-design",
+    "portfolio",
+    "website"
+  ],
+  "author": "The Opal Space",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/the-opal-space.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/the-opal-space/issues"
+  },
+  "homepage": "https://github.com/yourusername/the-opal-space#readme"
+}
